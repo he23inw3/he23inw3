@@ -52,14 +52,6 @@
 Last Updated on 12/7/2026, 4:54:22 AM</p>
 <!--END_SECTION:lapras-card-->
 
-# credly
-<!--START_SECTION:badges-->
-[![Professional Data Engineer](https://images.credly.com/size/80x80/images/d7d0d0f5-ea0b-4b3f-a76f-93934726573d/image.png)](https://www.credly.com/badges/972162d3-f3f1-4530-807a-43e6efbd7131)
-[![Professional Cloud Architect](https://images.credly.com/size/80x80/images/d96faaa1-8c14-4d2d-8927-46f33ccf4523/image.png)](https://www.credly.com/badges/8ba3c2ee-d6f1-41d4-82e3-fcf4111a1223)
-[![Professional Cloud Developer](https://images.credly.com/size/80x80/images/10227907-54b6-466f-a52c-1a26948f0aaf/image.png)](https://www.credly.com/badges/1af84d9d-e033-4efc-b19b-aea9c700466d)
-<!--END_SECTION:badges-->
-<hr />
-
 <h3>Where to find me</h3>
 <p>
 <a href="https://github.com/he23inw3" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a>
